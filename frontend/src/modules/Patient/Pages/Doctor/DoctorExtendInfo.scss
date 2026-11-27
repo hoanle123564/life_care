@@ -1,0 +1,72 @@
+.doctor-extend-info-container {
+    color: #333;
+    line-height: 1.6;
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 6px;
+    text-align: left;
+    border-left: 1px solid #ddd;
+    margin-left: 25px;
+    height: 80%;
+
+    .title {
+        color: #555;
+        margin-bottom: 3px;
+        font-size: 16px;
+    }
+
+    .clinic-name {
+        color: #007fff;
+        font-weight: 600;
+        margin-bottom: 2px;
+    }
+
+    .clinic-address {
+        color: #444;
+        margin-bottom: 6px;
+    }
+
+    .price-block {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #444;
+
+        .title {
+            font-weight: 600;
+            color: #555;
+            margin: 0;
+        }
+
+        .price {
+            font-weight: 500;
+            color: #000;
+            white-space: nowrap;
+        }
+
+        .appointment-type-label {
+            display: block;
+            margin-top: 2px;
+            color: #007b91;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .link {
+            background: none;
+            border: none;
+            color: #00bcd4;
+            text-decoration: underline;
+            cursor: pointer;
+            font-size: inherit;
+            padding: 0;
+            margin: 0;
+            font-family: inherit;
+        }
+
+        .link:hover {
+            color: #0097a7;
+            text-decoration: underline;
+        }
+    }
+}
